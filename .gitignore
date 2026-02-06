@@ -1,0 +1,11 @@
+cat <<EOF > .gitignore
+build/
+bin/
+*.exe
+*.o
+.gradle/
+captures/
+android-client/build/
+local.properties
+.DS_Store
+EOF
